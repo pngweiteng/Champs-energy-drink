@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flavor Lineup - CHAMPS Energy Drink</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="nav-container">
+        <div class="nav-content">
+            <div class="logo">CHAMPS Energy</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="business.html">Business</a></li>
+                <li><a href="investment.html">Investment</a></li>
+                <li><a href="flavors.html">Flavors</a></li>
+                <li><a href="pricing.html">Pricing</a></li>
+            </ul>
+            <div class="cart-section">
+                <a href="cart.html" class="cart-button">
+                    <span class="cart-icon">🛒</span>
+                    <span class="cart-text">Cart</span>
+                    <span class="cart-count" id="cart-count">0</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="flavor-container">
+        <div class="flavor-header">
+            <h1 class="flavor-title">CHAMPS Energy: Our Flavor Lineup</h1>
+            <p class="flavor-subtitle">Discover a taste for every moment with our exciting range of energy-boosting flavors, crafted for Singapore's dynamic lifestyle.</p>
+        </div>
+
+        <div class="flavor-content">
+            <div class="flavor-left">
+                <div class="light-beam"></div>
+                <div class="bottles-container">
+                    <img src="oreno-dew-purple.jpg" alt="Oreno Dew - Purple Energy Drink" class="bottle-item">
+                    <img src="merlion-splash-blue.jpg" alt="Merlion Splash - Blue Energy Drink" class="bottle-item">
+                    <img src="teh-tarik-turbo-orange.jpg" alt="Teh Tarik Turbo - Orange Energy Drink" class="bottle-item">
+                    <img src="skyline-charge-dark.jpg" alt="Skyline Charge - Dark Energy Drink" class="bottle-item">
+                    <img src="larca-heat-green.jpg" alt="Larca Heat - Green Energy Drink" class="bottle-item">
+                </div>
+            </div>
+
+            <div class="flavor-right">
+                <ul class="flavor-list">
+                    <li>Oreno Dew</li>
+                    <li>Merlion Splash</li>
+                    <li>Teh Tarik Turbo</li>
+                    <li>Skyline Charge</li>
+                    <li>Larca Heat</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Navigation Buttons -->
+    <div class="page-navigation">
+        <a href="investment.html" class="nav-button prev-button">
+            <span class="arrow">←</span>
+            <span>Back to Investment</span>
+        </a>
+        <a href="pricing.html" class="nav-button next-button">
+            <span>View Pricing Options</span>
+            <span class="arrow">→</span>
+        </a>
+    </div>
+    
+    <script src="cart.js"></script>
+</body>
+</html>

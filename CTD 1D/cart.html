@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart - CHAMPS Energy Drink</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="nav-container">
+        <div class="nav-content">
+            <div class="logo">CHAMPS Energy</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="business.html">Business</a></li>
+                <li><a href="investment.html">Investment</a></li>
+                <li><a href="flavors.html">Flavors</a></li>
+                <li><a href="pricing.html">Pricing</a></li>
+            </ul>
+            <div class="cart-section">
+                <a href="cart.html" class="cart-button">
+                    <span class="cart-icon">🛒</span>
+                    <span class="cart-text">Cart</span>
+                    <span class="cart-count" id="cart-count">0</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="cart-container">
+        <div class="cart-header">
+            <h1 class="cart-title">CHAMPS Energy Drink Store</h1>
+            <p class="cart-subtitle">Choose your favorite flavors and energize your day!</p>
+        </div>
+
+        <div class="products-grid">
+            <!-- Oreno Dew -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="oreno-dew-purple.jpg" alt="Oreno Dew - Purple Energy Drink" class="bottle-img">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Oreno Dew</h3>
+                    <p class="product-description">A refreshing blend of citrus and tropical flavors with purple orchid essence</p>
+                    <div class="product-price">$3.50</div>
+                    <div class="product-actions">
+                        <button class="quantity-btn minus" onclick="updateQuantity('oreno', -1)">-</button>
+                        <span class="quantity" id="oreno-qty">0</span>
+                        <button class="quantity-btn plus" onclick="updateQuantity('oreno', 1)">+</button>
+                        <button class="add-to-cart-btn" onclick="addToCart('oreno', 'Oreno Dew', 3.50)">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Merlion Splash -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="merlion-splash-blue.jpg" alt="Merlion Splash - Blue Energy Drink" class="bottle-img">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Merlion Splash</h3>
+                    <p class="product-description">Singapore's signature energy drink with a splash of local flavor and Merlion inspiration</p>
+                    <div class="product-price">$3.50</div>
+                    <div class="product-actions">
+                        <button class="quantity-btn minus" onclick="updateQuantity('merlion', -1)">-</button>
+                        <span class="quantity" id="merlion-qty">0</span>
+                        <button class="quantity-btn plus" onclick="updateQuantity('merlion', 1)">+</button>
+                        <button class="add-to-cart-btn" onclick="addToCart('merlion', 'Merlion Splash', 3.50)">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Teh Tarik Turbo -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="teh-tarik-turbo-orange.jpg" alt="Teh Tarik Turbo - Orange Energy Drink" class="bottle-img">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Teh Tarik Turbo</h3>
+                    <p class="product-description">Traditional tea flavor with an energy boost and authentic tea leaf essence</p>
+                    <div class="product-price">$3.50</div>
+                    <div class="product-actions">
+                        <button class="quantity-btn minus" onclick="updateQuantity('teh', -1)">-</button>
+                        <span class="quantity" id="teh-qty">0</span>
+                        <button class="quantity-btn plus" onclick="updateQuantity('teh', 1)">+</button>
+                        <button class="add-to-cart-btn" onclick="addToCart('teh', 'Teh Tarik Turbo', 3.50)">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Skyline Charge -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="skyline-charge-dark.jpg" alt="Skyline Charge - Dark Energy Drink" class="bottle-img">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Skyline Charge</h3>
+                    <p class="product-description">Urban energy for the city lifestyle with a sleek cityscape design</p>
+                    <div class="product-price">$3.50</div>
+                    <div class="product-actions">
+                        <button class="quantity-btn minus" onclick="updateQuantity('skyline', -1)">-</button>
+                        <span class="quantity" id="skyline-qty">0</span>
+                        <button class="quantity-btn plus" onclick="updateQuantity('skyline', 1)">+</button>
+                        <button class="add-to-cart-btn" onclick="addToCart('skyline', 'Skyline Charge', 3.50)">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Larca Heat -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="larca-heat-green.jpg" alt="Larca Heat - Green Energy Drink" class="bottle-img">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Larca Heat</h3>
+                    <p class="product-description">Spicy kick with energizing power and authentic local flavor inspiration</p>
+                    <div class="product-price">$3.50</div>
+                    <div class="product-actions">
+                        <button class="quantity-btn minus" onclick="updateQuantity('larca', -1)">-</button>
+                        <span class="quantity" id="larca-qty">0</span>
+                        <button class="quantity-btn plus" onclick="updateQuantity('larca', 1)">+</button>
+                        <button class="add-to-cart-btn" onclick="addToCart('larca', 'Larca Heat', 3.50)">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Cart Summary -->
+        <div class="cart-summary">
+            <h3>Cart Summary</h3>
+            
+            <!-- Discount Options -->
+            <div class="discount-options">
+                <div class="discount-option">
+                    <label class="discount-checkbox">
+                        <input type="checkbox" id="student-discount" onchange="applyDiscounts()">
+                        <span class="checkmark"></span>
+                        <span class="discount-text">
+                            <strong>Student Discount (10% off)</strong>
+                            <small>Valid student ID required</small>
+                        </span>
+                    </label>
+                </div>
+                
+                <div class="discount-option">
+                    <label class="discount-checkbox">
+                        <input type="checkbox" id="multipack-discount" onchange="applyDiscounts()">
+                        <span class="checkmark"></span>
+                        <span class="discount-text">
+                            <strong>Complete Set (15% off)</strong>
+                            <small>Buy all 5 flavors and save!</small>
+                        </span>
+                    </label>
+                </div>
+            </div>
+            
+            <div id="cart-items"></div>
+            
+            <!-- Price Breakdown -->
+            <div class="price-breakdown">
+                <div class="price-line">
+                    <span>Subtotal:</span>
+                    <span>$<span id="subtotal">0.00</span></span>
+                </div>
+                <div class="price-line discount-line" id="student-discount-line" style="display: none;">
+                    <span>Student Discount (10%):</span>
+                    <span>-$<span id="student-discount-amount">0.00</span></span>
+                </div>
+                <div class="price-line discount-line" id="multipack-discount-line" style="display: none;">
+                    <span>Complete Set Discount (15%):</span>
+                    <span>-$<span id="multipack-discount-amount">0.00</span></span>
+                </div>
+                <div class="price-line total-line">
+                    <strong>Total: $<span id="cart-total">0.00</span></strong>
+                </div>
+            </div>
+            
+            <button class="checkout-btn" onclick="checkout()">Proceed to Checkout</button>
+        </div>
+    </div>
+
+    <script src="cart.js"></script>
+</body>
+</html>
